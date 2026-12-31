@@ -83,6 +83,21 @@ body{width:100%;min-height:100vh;min-height:100svh;height:auto!important;display
 @media(max-height:760px){body{justify-content:flex-start!important;padding-top:14px!important;padding-bottom:18px!important}.card{margin:0 auto!important}}
 @media(max-height:600px) and (orientation:landscape){body{justify-content:flex-start!important}.card{max-width:390px!important;padding:16px!important}.card .mb-6{margin-bottom:12px!important}.card .mb-5{margin-bottom:10px!important}.card .w-28{width:76px!important;height:76px!important}.card .w-24{width:66px!important;height:66px!important}}
 </style>
+
+<style id="malik-mobile-top-gap-fix">
+/* Remove excessive blank space above the card on phones */
+@media(max-width:600px){
+  html,body{margin:0!important}
+  body{
+    justify-content:flex-start!important;
+    align-items:center!important;
+    min-height:100svh!important;
+    padding:8px 10px max(14px,env(safe-area-inset-bottom))!important;
+    gap:0!important;
+  }
+  body>.card{margin:0 auto!important;transform:none!important}
+}
+</style>
 </head>
 <body class="min-h-screen flex items-center justify-center px-4 py-6">
 <div class="scene" aria-hidden="true"><div class="glow one"></div><div class="glow two"></div><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div></div>
